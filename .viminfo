@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq
-|2,0,1756710401,,"wq"
+|2,0,1756792515,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +25,33 @@
 # Registers:
 
 # File marks:
-'0  5  4  ~/mobily.java
-|4,48,5,4,1756710401,"~/mobily.java"
+'0  3  6  ~/apple.java
+|4,48,3,6,1756792515,"~/apple.java"
+'1  5  4  ~/mobily.java
+|4,49,5,4,1756710401,"~/mobily.java"
 
 # Jumplist (newest first):
+-'  3  6  ~/apple.java
+|4,39,3,6,1756792515,"~/apple.java"
+-'  1  0  ~/apple.java
+|4,39,1,0,1756792505,"~/apple.java"
+-'  5  4  ~/mobily.java
+|4,39,5,4,1756710401,"~/mobily.java"
 -'  5  4  ~/mobily.java
 |4,39,5,4,1756710401,"~/mobily.java"
 -'  1  0  ~/mobily.java
 |4,39,1,0,1756710213,"~/mobily.java"
+-'  1  0  ~/mobily.java
+|4,39,1,0,1756710213,"~/mobily.java"
 
 # History of marks within files (newest to oldest):
+
+> ~/apple.java
+	*	1756792514	0
+	"	3	6
+	^	3	7
+	.	3	6
+	+	3	6
 
 > ~/mobily.java
 	*	1756710396	0
